@@ -1,0 +1,603 @@
+fileFormatVersion: 2
+guid: 1a66d6eda54078148ae1a871f92a2a1a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 151432690787461469
+    second: Basic Character Sword Die_0
+  - first:
+      213: 4851272085723039263
+    second: Basic Character Sword Die_1
+  - first:
+      213: -4370278401693373599
+    second: Basic Character Sword Die_2
+  - first:
+      213: -2576162786693937883
+    second: Basic Character Sword Die_3
+  - first:
+      213: 2816475073157791558
+    second: Basic Character Sword Die_4
+  - first:
+      213: -5256602028002124647
+    second: Basic Character Sword Die_5
+  - first:
+      213: 3705338335191982383
+    second: Basic Character Sword Die_6
+  - first:
+      213: 2397039185708916314
+    second: Basic Character Sword Die_7
+  - first:
+      213: 8346045065714292121
+    second: Basic Character Sword Die_8
+  - first:
+      213: -3711041342643380500
+    second: Basic Character Sword Die_9
+  - first:
+      213: 8367796670902883847
+    second: Basic Character Sword Die_10
+  - first:
+      213: 3981956112808534814
+    second: Basic Character Sword Die_11
+  - first:
+      213: -3593536587615118072
+    second: Basic Character Sword Die_12
+  - first:
+      213: 6072513517796854674
+    second: Basic Character Sword Die_13
+  - first:
+      213: 3354649532490650396
+    second: Basic Character Sword Die_14
+  - first:
+      213: 3754585121799610478
+    second: Basic Character Sword Die_15
+  - first:
+      213: -813133410128218770
+    second: Basic Character Sword Die_16
+  - first:
+      213: 3355665894090053177
+    second: Basic Character Sword Die_17
+  - first:
+      213: 7631771045685209435
+    second: Basic Character Sword Die_18
+  - first:
+      213: 6424902937009994370
+    second: Basic Character Sword Die_19
+  - first:
+      213: -1629225433210689933
+    second: Basic Character Sword Die_20
+  - first:
+      213: -4188380450436181758
+    second: Basic Character Sword Die_21
+  - first:
+      213: -8338616440490240688
+    second: Basic Character Sword Die_22
+  - first:
+      213: -6339184614818156854
+    second: Basic Character Sword Die_23
+  - first:
+      213: -1977154919956674616
+    second: Basic Character Sword Die_24
+  - first:
+      213: 1609611088251258758
+    second: Basic Character Sword Die_25
+  - first:
+      213: 694020102270020963
+    second: Basic Character Sword Die_26
+  - first:
+      213: 37108090836519536
+    second: Basic Character Sword Die_27
+  - first:
+      213: -9162906657462405519
+    second: Basic Character Sword Die_28
+  - first:
+      213: -8080817785031476730
+    second: Basic Character Sword Die_29
+  - first:
+      213: 4883442205212019314
+    second: Basic Character Sword Die_30
+  - first:
+      213: -3168071405817428733
+    second: Basic Character Sword Die_31
+  - first:
+      213: 3276174163627917391
+    second: Basic Character Sword Die_32
+  - first:
+      213: -1459154645694676315
+    second: Basic Character Sword Die_33
+  - first:
+      213: 222302130155019455
+    second: Basic Character Sword Die_34
+  - first:
+      213: 6498630037187733453
+    second: Basic Character Sword Die_35
+  - first:
+      213: -6047071864012838693
+    second: Basic Character Sword Die_36
+  - first:
+      213: -8469132220048935851
+    second: Basic Character Sword Die_37
+  - first:
+      213: 4777077622401809369
+    second: Basic Character Sword Die_38
+  - first:
+      213: 5961855023414029602
+    second: Basic Character Sword Die_39
+  - first:
+      213: 3600165821964250244
+    second: Basic Character Sword Die_40
+  - first:
+      213: 6744024467528418989
+    second: Basic Character Sword Die_41
+  - first:
+      213: 1306344221731937911
+    second: Basic Character Sword Die_42
+  - first:
+      213: -8073346549013103783
+    second: Basic Character Sword Die_43
+  - first:
+      213: -6847127880369676642
+    second: Basic Character Sword Die_44
+  - first:
+      213: 3362547873541535440
+    second: Basic Character Sword Die_45
+  - first:
+      213: 4902441446577222820
+    second: Basic Character Sword Die_46
+  - first:
+      213: -2267670354790465341
+    second: Basic Character Sword Die_47
+  - first:
+      213: 5573250802917984344
+    second: Basic Character Sword Die_48
+  - first:
+      213: 5570568232442774572
+    second: Basic Character Sword Die_49
+  - first:
+      213: -3030342555716838542
+    second: Basic Character Sword Die_50
+  - first:
+      213: 2141204488740614631
+    second: Basic Character Sword Die_51
+  - first:
+      213: 1328568939872762002
+    second: Basic Character Sword Die_52
+  - first:
+      213: 6328025449604590442
+    second: Basic Character Sword Die_53
+  - first:
+      213: 6879864778050647382
+    second: Basic Character Sword Die_54
+  - first:
+      213: 7501391086367507336
+    second: Basic Character Sword Die_55
+  - first:
+      213: 8980472013695196437
+    second: Basic Character Sword Die_56
+  - first:
+      213: 3219452635444855682
+    second: Basic Character Sword Die_57
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Basic Character Sword Die_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59a4cdda3ff91200800000000000000
+      internalID: 151432690787461469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Basic Character Sword Die_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f164a42424e235340800000000000000
+      internalID: 4851272085723039263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Basic Character Sword Die_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b2189c2f6a953c0800000000000000
+      internalID: -4370278401693373599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Basic Character Sword Die_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52507873891af3cd0800000000000000
+      internalID: -2576162786693937883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Basic Character Sword Die_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64fff4e1821261720800000000000000
+      internalID: 2816475073157791558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Basic Character Sword Die_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99cd5536e4ccc07b0800000000000000
+      internalID: -5256602028002124647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Basic Character Sword Die_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2161c985910c6330800000000000000
+      internalID: 3705338335191982383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Basic Character Sword Die_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e1fd8707ef34120800000000000000
+      internalID: 2397039185708916314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Basic Character Sword Die_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9955d4d94cb13d370800000000000000
+      internalID: 8346045065714292121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Basic Character Sword Die_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceed3f09f8bbf7cc0800000000000000
+      internalID: -3711041342643380500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Basic Character Sword Die_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706dcd9dcb2602470800000000000000
+      internalID: 8367796670902883847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Basic Character Sword Die_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13e52fbcffb24730800000000000000
+      internalID: 3981956112808534814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Basic Character Sword Die_12
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80dd4df4381312ec0800000000000000
+      internalID: -3593536587615118072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2f9c30bd38e41de4095b359fca7603be
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Basic Character Sword Die_0: 151432690787461469
+      Basic Character Sword Die_1: 4851272085723039263
+      Basic Character Sword Die_10: 8367796670902883847
+      Basic Character Sword Die_11: 3981956112808534814
+      Basic Character Sword Die_12: -3593536587615118072
+      Basic Character Sword Die_2: -4370278401693373599
+      Basic Character Sword Die_3: -2576162786693937883
+      Basic Character Sword Die_4: 2816475073157791558
+      Basic Character Sword Die_5: -5256602028002124647
+      Basic Character Sword Die_6: 3705338335191982383
+      Basic Character Sword Die_7: 2397039185708916314
+      Basic Character Sword Die_8: 8346045065714292121
+      Basic Character Sword Die_9: -3711041342643380500
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

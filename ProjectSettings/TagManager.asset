@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - sword
+  - spider
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ignore Collision
+  - Water
+  - UI
+  - Ground
+  - PlayerLayer
+  - EnemyLayer
+  - SwordLayer
+  - spearlayer
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Backgrounds
+    uniqueID: 1617511393
+    locked: 0
+  - name: Objects
+    uniqueID: 2885990071
+    locked: 0
+  - name: Zemin
+    uniqueID: 1485552493
+    locked: 0
+  - name: Objects2
+    uniqueID: 3768810327
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Objects
+    uniqueID: 1939367401
+    locked: 0
+  - name: Effects
+    uniqueID: 3922673163
+    locked: 0
+  - name: Player
+    uniqueID: 2899091511
+    locked: 0
+  m_RenderingLayers:
+  - Default
